@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZIGU Waikiki — Japanese Izakaya, Sushi & Sake Bar</title>
+<meta name="description" content="ZIGU Japanese izakaya in Waikiki: local Hawaii ingredients, sushi, sake, happy hour daily 4–6 PM, dinner 4–11 PM at 413 Seaside Ave. Reserve on OpenTable.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"ZIGU","servesCuisine":["Japanese","Izakaya","Sushi"],"priceRange":"$31-$50","telephone":"+1-808-212-9252","address":{"@type":"PostalAddress","streetAddress":"413 Seaside Ave","addressLocality":"Honolulu","addressRegion":"HI","postalCode":"96815","addressCountry":"US"},"openingHours":"Mo-Su 16:00-23:00","acceptsReservations":"https://www.opentable.com/r/zigu-honolulu","url":"https://www.zigu.us"}</script>
+<style>body{margin:0;font-family:Georgia,serif;background:#f7f1e5;color:#17130f}header{background:#17130f;color:#f7f1e5;padding:18px;text-align:center}.logo{font-size:44px;letter-spacing:8px}.hanko{display:inline-block;background:#b3352b;color:white;padding:3px 8px;border-radius:3px}.lang button{margin:3px;padding:7px 12px;border-radius:20px}.hero{width:100%;height:52vh;object-fit:cover}main{max-width:900px;margin:auto;padding:22px}.card{background:#fffaf0;border:1px solid #d8c7a8;border-radius:16px;padding:18px;margin:16px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.grid img{width:100%;height:190px;object-fit:cover;border-radius:12px}.price{color:#8a5a19;font-weight:bold}.bar{position:sticky;bottom:0;background:#17130f;padding:12px;display:flex;gap:8px}.bar a{flex:1;text-align:center;background:#c98a2d;color:white;padding:13px;border-radius:10px;text-decoration:none;font-family:sans-serif}</style></head>
+<body><header><div class="logo">ZIGU <span class="hanko">地喰</span></div><p id="tag">Where Japanese flavors meet island spirit.</p>
+<div class="lang"><button onclick="setLang('en')">EN</button><button onclick="setLang('ja')">日本語</button><button onclick="setLang('zh')">中文</button><button onclick="setLang('ko')">한국어</button></div></header>
+<img class="hero" src="sushi.jpg" alt="ZIGU sushi">
+<main><section class="card"><h2 id="visit">Visit</h2><p>413 Seaside Ave, Honolulu, HI 96815<br><a href="tel:+18082129252">(808) 212-9252</a></p><p id="hours">Dinner daily 4:00–11:00 PM · Happy Hour daily 4:00–6:00 PM · Last order 10:30 PM</p><p id="award">2026 Hale ‘Aina: Best Overall Japanese Silver · Best Izakaya Silver · Best Late-Night Eats Silver · Best Sushi Finalist</p></section>
+<section class="card"><h2 id="menu">Menu highlights</h2>
+<!-- EDIT PRICES HERE: change data-price only; displayed price syncs -->
+<ul>
+<li>Party Plan Classic (10 dishes, 4–50 guests) <span class="price" data-price="55"></span> / person</li>
+<li>Party Plan Premium (9 dishes, 4–50 guests) <span class="price" data-price="75"></span> / person</li>
+<li>Happy Hour Kirin Ichiban draft <span class="price" data-price="3.99"></span></li>
+<li>Happy Hour highball / lemon sour <span class="price" data-price="6"></span></li>
+<li>Happy Hour house sake <span class="price" data-price="7"></span></li>
+<li>Happy Hour appetizers from <span class="price" data-price="5"></span></li>
+<li>Japanese meal sets from <span class="price" data-price="18"></span></li>
+</ul></section>
+<section class="grid"><div class="card"><img src="ahi-cutlet.jpg" alt="Hawaiian ahi cutlet"><h3>Hawaiian Ahi Cutlet</h3></div><div class="card"><img src="appetizer.jpg" alt="ZIGU appetizer"><h3>Izakaya Favorites</h3></div></section>
+<section class="card"><h2 id="reserve">Reservations</h2><p><a href="https://www.opentable.com/r/zigu-honolulu">Reserve on OpenTable</a> · <a href="https://www.google.com/maps/search/?api=1&query=ZIGU+413+Seaside+Ave+Honolulu+HI+96815">Directions</a></p></section>
+</main><footer style="text-align:center;padding:20px">ZIGU · 413 Seaside Ave, Honolulu, HI 96815 · (808) 212-9252</footer>
+<nav class="bar"><a href="tel:+18082129252" id="call">Call</a><a href="https://www.opentable.com/r/zigu-honolulu" id="book">Reserve</a><a href="#menu" id="menubtn">Menu</a></nav>
+<script>document.querySelectorAll('[data-price]').forEach(e=>e.textContent='$'+e.dataset.price);
+const T={en:{tag:"Where Japanese flavors meet island spirit.",visit:"Visit",hours:"Dinner daily 4:00–11:00 PM · Happy Hour daily 4:00–6:00 PM · Last order 10:30 PM",menu:"Menu highlights",reserve:"Reservations",call:"Call",book:"Reserve",menubtn:"Menu"},
+ja:{tag:"日本の味と島の心が出会う場所。",visit:"店舗情報",hours:"夕食 毎日16:00–23:00 · ハッピーアワー 毎日16:00–18:00 · ラストオーダー22:30",menu:"メニュー",reserve:"ご予約",call:"電話",book:"予約",menubtn:"メニュー"},
+zh:{tag:"日本風味與島嶼精神相遇。",visit:"到訪資訊",hours:"晚餐 每日16:00–23:00 · 歡樂時光 每日16:00–18:00 · 最後點餐22:30",menu:"菜單精選",reserve:"預訂",call:"致電",book:"預訂",menubtn:"菜單"},
+ko:{tag:"일본의 맛과 섬의 정신이 만나는 곳.",visit:"방문 정보",hours:"저녁 매일 16:00–23:00 · 해피아워 매일 16:00–18:00 · 마지막 주문 22:30",menu:"메뉴 하이라이트",reserve:"예약",call:"전화",book:"예약",menubtn:"메뉴"}};
+function setLang(l){document.documentElement.lang=l;for(const k in T[l]){const e=document.getElementById(k);if(e)e.textContent=T[l][k]}}</script></body></html>
