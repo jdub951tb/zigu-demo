@@ -20,7 +20,7 @@ main,section>*{max-width:1200px}.card{border-radius:16px}.grid{gap:24px}
 @media(max-width:800px){body{font-size:16px}.sticky,.bar{min-height:60px;padding-bottom:max(10px,env(safe-area-inset-bottom))}.sticky a,.bar a{min-height:48px;display:flex;align-items:center;justify-content:center}.btn{min-height:50px}}
 </style></head>
 <body><header><div class="logo">ZIGU <span class="hanko">地喰</span></div><p id="tag">Where Japanese flavors meet island spirit.</p>
-<div class="lang"><button onclick="setLang('en')">EN</button><button onclick="setLang('ja')">日本語</button><button onclick="setLang('zh')">中文</button><button onclick="setLang('ko')">한국어</button></div></header>
+<div class="lang"><button onclick="setLang('en')">EN</button><button onclick="setLang('ja')">日本語</button><button onclick="setLang('zh')">简体中文</button><button onclick="setLang('ko')">한국어</button></div></header>
 <img class="hero" src="sushi.jpg" alt="ZIGU sushi">
 <main><section class="card"><h2 id="visit">Visit</h2><p>413 Seaside Ave, Honolulu, HI 96815<br><a href="tel:+18082129252">(808) 212-9252</a></p><p id="hours">Dinner daily 4:00–11:00 PM · Happy Hour daily 4:00–6:00 PM · Last order 10:30 PM</p><p id="award">2026 Hale ‘Aina: Best Overall Japanese Silver · Best Izakaya Silver · Best Late-Night Eats Silver · Best Sushi Finalist</p></section>
 <section class="card"><h2 id="menu">Menu highlights</h2>
@@ -43,4 +43,7 @@ const T={en:{tag:"Where Japanese flavors meet island spirit.",visit:"Visit",hour
 ja:{tag:"日本の味と島の心が出会う場所。",visit:"店舗情報",hours:"夕食 毎日16:00–23:00 · ハッピーアワー 毎日16:00–18:00 · ラストオーダー22:30",menu:"メニュー",reserve:"ご予約",call:"電話",book:"予約",menubtn:"メニュー"},
 zh:{tag:"日本風味與島嶼精神相遇。",visit:"到訪資訊",hours:"晚餐 每日16:00–23:00 · 歡樂時光 每日16:00–18:00 · 最後點餐22:30",menu:"菜單精選",reserve:"預訂",call:"致電",book:"預訂",menubtn:"菜單"},
 ko:{tag:"일본의 맛과 섬의 정신이 만나는 곳.",visit:"방문 정보",hours:"저녁 매일 16:00–23:00 · 해피아워 매일 16:00–18:00 · 마지막 주문 22:30",menu:"메뉴 하이라이트",reserve:"예약",call:"전화",book:"예약",menubtn:"메뉴"}};
-function setLang(l){document.documentElement.lang=l;for(const k in T[l]){const e=document.getElementById(k);if(e)e.textContent=T[l][k]}}</script></body></html>
+function setLang(l){document.documentElement.lang=l;for(const k in T[l]){const e=document.getElementById(k);if(e)e.textContent=T[l][k]}}</script><footer style="text-align:center;padding:28px"><a href="https://www.instagram.com/zigu.hi" target="_blank" rel="noopener" aria-label="ZIGU Instagram" style="font-size:28px;text-decoration:none;margin:0 10px">◎ Instagram @zigu.hi</a> <a href="https://www.tiktok.com/search?q=ZIGU%20Waikiki" target="_blank" rel="noopener" aria-label="ZIGU TikTok" style="font-size:28px;text-decoration:none;margin:0 10px">♪ TikTok</a></footer><script>
+const I18N={en:{visit:"Visit",menu:"Full dinner menu",food:"Our Food",res:"Reservations"},zh:{visit:"到访",menu:"完整晚餐菜单",food:"我们的美食",res:"预订"},ko:{visit:"방문",menu:"전체 저녁 메뉴",food:"우리 음식",res:"예약"},ja:{visit:"アクセス",menu:"ディナーメニュー",food:"料理",res:"ご予約"}};
+function setLang(l){document.documentElement.lang=l==='zh'?'zh-CN':l;document.querySelectorAll('h2').forEach(h=>{let t=h.textContent.trim();if(t==='Visit'||Object.values(I18N).some(x=>x.visit===t))h.textContent=I18N[l].visit;if(t.includes('dinner menu')||Object.values(I18N).some(x=>x.menu===t))h.textContent=I18N[l].menu;if(t==='Our Food'||Object.values(I18N).some(x=>x.food===t))h.textContent=I18N[l].food;if(t==='Reservations'||Object.values(I18N).some(x=>x.res===t))h.textContent=I18N[l].res;});}
+</script></body></html>
